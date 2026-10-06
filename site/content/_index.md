@@ -3,7 +3,7 @@ title: "SCTPhantom — SCTP ASCONF transport use-after-free"
 description: "Linux kernel SCTP ASCONF DEL-IP use-after-free (CVE-2026-64564, SCTPhantom) — remote-triggerable transport UAF, local privilege escalation and container-to-host escape — distro patch status tracker"
 layout: "single"
 date: 2026-08-10
-lastmod: 2026-09-27
+lastmod: 2026-10-06
 cover:
   image: "sctphantom-tracker.png"
   alt: "SCTPhantom — Linux kernel SCTP ASCONF transport use-after-free tracker"
@@ -134,7 +134,7 @@ is fixed.
 | Linux kernel | 5.15.x | 5.15.221 | 5.15.216 | 2026-08-19 | :white_check_mark: Fixed — LTS |
 | Linux kernel | 5.10.x | 5.10.270 | 5.10.265 | 2026-08-19 | :white_check_mark: Fixed — LTS |
 | Debian | sid (unstable) | 7.2.8-1 | 7.1.6-1 | 2026-08-04 | :white_check_mark: Fixed |
-| Debian | forky (testing) | 7.2.6-1 | 7.1.6-1 | 2026-08-08 | :white_check_mark: Fixed |
+| Debian | forky (testing) | 7.2.6-1 | 7.1.6-1 | 2026-08-07 | :white_check_mark: Fixed |
 | Debian | 13 (trixie) | 6.12.107-1 | 6.12.101-1 | 2026-08-06 | :white_check_mark: Fixed — DSA-6415-1 |
 | Debian | 12 (bookworm) | 6.1.187-1 | 6.1.187-1 | 2026-09-08 | :white_check_mark: Fixed |
 | Debian | 12 (6.12 opt-in) | 6.12.107-1~deb12u1 | 6.12.101-1~deb12u1 | 2026-08-15 | :white_check_mark: Fixed |
@@ -480,9 +480,9 @@ readers never need it.
   - sid resolved *fixed*; the tracker's fixed version for unstable is
     `7.1.6-1` (upstream 7.1.6, the 7.1 branch's first-fixed release),
     first seen 2026-08-04 per snapshot.debian.org.
-  - forky resolved *fixed*; `7.1.6-1` migrated to testing 2026-08-08
-    (via tracker.debian.org testing watch), the first fixed kernel in
-    the suite.
+  - forky resolved *fixed*; `7.1.6-1` migrated to testing 2026-08-07
+    (via snapshot.debian.org's `dists/testing` index), the first fixed
+    kernel in the suite.
   - trixie resolved *fixed*; first fixed `6.12.101-1`, shipped via
     **DSA-6415-1** (trixie-security, first seen 2026-08-06).
   - bookworm resolved *fixed*; first fixed `6.1.187-1` via
