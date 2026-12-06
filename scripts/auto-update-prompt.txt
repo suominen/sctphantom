@@ -99,7 +99,7 @@ leave behind is the edited tracker (and its commit).
       time — re-check them every run, since a later stable batch is the
       most likely place the tracker changes. The backport is a cherry-pick
       with a NEW sha, so search by subject, not `git tag --contains`:
-        git -C ~/src/linux/stable log origin/linux-<series>.y \
+        git -C ~/src/linux/stable log v<series>..origin/linux-<series>.y \
           --grep="don't free the ASCONF's own transport" --format='%h %s'
       Empty output on a series means it is still unpatched (Vulnerable) —
       NOT "not affected"; every SCTP-capable series is in-window.
