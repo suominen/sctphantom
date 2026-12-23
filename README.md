@@ -25,7 +25,7 @@ Deployment plan and current setup state live in
 
 ## Local development
 
-Requires Hugo ≥ 0.146.0 (the standard edition suffices: no Sass or image
+Requires Hugo ≥ 0.158.0 (the standard edition suffices: no Sass or image
 processing in this site) and Go (for Hugo Modules to fetch the PaperMod
 theme).
 
@@ -42,7 +42,7 @@ shell auto-activates whenever you `cd` into the repo.
 
 ### Without Nix
 
-Install Hugo ≥ 0.146.0 and Go ≥ 1.24 yourself (`CLAUDE.md` § "Build
+Install Hugo ≥ 0.158.0 and Go ≥ 1.24 yourself (`CLAUDE.md` § "Build
 environment" has the `go install` recipe), then:
 
 ```sh
